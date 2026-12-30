@@ -1,4 +1,4 @@
-# ignore env files
+.venv/
+__pycache__/
+*.db
 .env
-.env.*
-*.env
