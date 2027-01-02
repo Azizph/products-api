@@ -1,3 +1,7 @@
 *.db
 data/
 main
+
+*.db
+.venv/
+/products-api
